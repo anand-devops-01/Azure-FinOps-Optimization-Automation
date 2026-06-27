@@ -1,0 +1,12 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Variable files (may contain secrets)
+terraform.tfvars
+
+# Crash logs
+crash.log
